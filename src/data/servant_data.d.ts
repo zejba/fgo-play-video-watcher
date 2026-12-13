@@ -15,5 +15,5 @@ export interface ServantParam {
   };
 }
 
-declare const servantData: ServantParam[];
+declare const servantData: { servants: ServantParam[] };
 export default servantData;
